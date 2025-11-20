@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+</style>
+</head>
+<body>
+<h2>Student Details with Photo Upload</h2>
+
+
+<input type="file" id="photoUpload" accept="image/*"><br><br>
+
+
+<div class="student-card">
+<img id="studentPhoto" src="https://via.placeholder.com/120" alt="Student Photo" />
+<h3 id="name">Selvaraj</h3>
+<p> Roll No:24e2501</p>
+<p> Class: BCA A</p>
+</div>
+
+
+<h2>Student Table</h2>
+<table border="1">
+<thead>
+<tr>
+<th>S.NO</th>
+<th>Name</th>
+<th>Roll No</th>
+<th>Class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Kalpana</td>
+<td>24e2503</td>
+<td>BCA A</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Krishna Priya</td>
+<td>24e2502</td>
+<td>BCA A</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Selvaraj</td>
+<td>24e2501</td>
+<td>BCA A</td>
+</tr>
+</tbody>
+</table>
+
+
+<script>
+const upload = document.getElementById("photoUpload");
+const photo = document.getElementById("studentPhoto");
+
+
+upload.addEventListener("change", function () {
+const file = this.files[0];
+if (file) {
+photo.src = URL.createObjectURL(file);
+}
+});
+</script>
+</body>
+</html>
